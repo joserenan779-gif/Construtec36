@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Construtec Engenharia</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0f172a;
+    color: #e5e7eb;
+}
+.Logo {
+    width: 100px;
+    height: 80px;
+    border-radius: 100%;
+    display: block;
+    object-fit: cover;
+    margin: 0 auto 10px;
+}
+
+header {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1503387762-592deb58ef4e') center/cover;
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: #020617;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: #e5e7eb;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+section {
+    padding: 40px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.card {
+    background: #1e293b;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+    opacity: 0;
+    transform: translateY(30px);
+    transition: 0.6s;
+}
+
+.card.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+footer {
+    background-color: #020617;
+    color: #9ca3af;
+    text-align: center;
+    padding: 20px;
+}
+
+/* WhatsApp */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 60px;
+    z-index: 999;
+}
+
+.whatsapp img {
+    width: 100%;
+    border-radius: 50%;
+}
+
+/* Login */
+.box {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+.box input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 6px;
+}
+
+.box input[type="submit"] {
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+      <img src="Logo.jpg" class="Logo">
+    <h1>Construtec Engenharia</h1>
+    <p>Soluções inteligentes para sua obra</p>
+</header>
+
+<nav>
+    <a href="#inicio">Início</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#contato">Contato</a>
+    <a href="login">login</a>
+</nav>
+
+<section id="sobre">
+    <div class="container">
+        <h2>Sobre a Empresa</h2>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd">
+            <p>A Construtec Engenharia é especializada em projetos, construção e consultoria técnica, oferecendo soluções seguras, econômicas e de qualidade.</p>
+        </div>
+    </div>
+</section>
+
+<section id="servicos">
+    <div class="container">
+        <h2>Serviços</h2>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc">
+            <h3>Projetos de Engenharia</h3>
+            <p>Projetos estruturais, hidráulicos e fundações.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e">
+            <h3>Construção</h3>
+            <p>Casas, reformas e ampliações.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1590650046871-92c887180603">
+            <h3>Gerenciamento de Obras</h3>
+            <p>Controle de custos e cronograma.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1556155092-8707de31f9c4">
+            <h3>Consultoria Técnica</h3>
+            <p>Laudos e avaliações.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contato">
+    <div class="container">
+        <h2>Contato</h2>
+
+        <div class="card">
+            <p>Email: contato@construtec.com</p>
+            <p>Telefone: +55 81 99343-177</p>
+            <p>Instagram: @construtec</p>
+        </div>
+        <section id="login"><div
+        class="container">
+        </div>
+        <h2>login</h2>
+        <div class="card">
+            <p>Prezado(a) usuário(a),
+Para acessar o sistema, por favor realize o login. Caso ainda não possua uma conta, solicitamos que efetue o cadastro para continuar.Aqui em baixo⬇️
+
+</p>
+        </div>
+            
+
+        <form class="box">
+            <h2>Login</h2>
+            <input type="text" placeholder="Usuário">
+            <input type="email" placeholder="Email">
+            <input type="password" placeholder="Senha">
+            <input type="submit" value="Entrar">
+        </form>
+
+    </div>
+</section>
+
+<a href="https://wa.me/558199343177?text=Olá,%20quero%20um%20orçamento" class="whatsapp" target="_blank">
+    <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png">
+</a>
+
+<footer>
+    <p>© 2026 Construtec Engenharia - Todos os direitos reservados</p>
+</footer>
+
+<script>
+const cards = document.querySelectorAll('.card');
+
+window.addEventListener('scroll', () => {
+    cards.forEach(card => {
+        const top = card.getBoundingClientRect().top;
+        if(top < window.innerHeight - 100){
+            card.classList.add('show');
+        }
+    });
+});
+</script>
+
+</body>
+</html>
